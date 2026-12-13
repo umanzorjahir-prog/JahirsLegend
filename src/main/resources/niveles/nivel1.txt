@@ -1,0 +1,47 @@
+# ======================================================
+#  Jahir's Legend - Nivel 1
+#  Formato:  clave=valor
+#  evento=FILA TIPO COLUMNA
+#    FILA    = tiles contados desde el inicio (abajo)
+#    COLUMNA = 0..15 (si cae en un obstáculo se mueve al sendero)
+#    TIPO    = JABALI | ABEJA | CARACOL | CORAZON | GEMA | PODER | JEFE
+# ======================================================
+nombre=El Prado de Altobosque
+subtitulo=Las afueras del pueblo. Algo despertó a las criaturas del bosque.
+longitud=130
+semilla=11
+arboles=Green,Yellow
+edificios=si
+rocas=si
+colmenas=no
+densidad=1.3
+tinte=0,0,0,0
+oscuridad=0
+tutorial=si
+
+evento=16 CARACOL 7
+evento=22 CARACOL 3
+evento=22 GEMA 9
+evento=29 CARACOL 5
+evento=32 CARACOL 10
+evento=37 JABALI 12
+evento=43 JABALI 8
+evento=50 CARACOL 6
+evento=51 GEMA 6
+evento=57 CARACOL 4
+evento=60 JABALI 11
+evento=68 JABALI 10
+evento=69 CORAZON 8
+evento=76 JABALI 5
+evento=78 CARACOL 3
+evento=80 CARACOL 9
+evento=87 JABALI 12
+evento=88 PODER 8
+evento=95 JABALI 4
+evento=96 JABALI 11
+evento=100 CARACOL 6
+evento=104 CARACOL 7
+evento=107 CARACOL 9
+evento=112 JABALI 10
+evento=113 GEMA 8
+evento=118 JABALI 8

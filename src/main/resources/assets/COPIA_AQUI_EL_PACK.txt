@@ -1,0 +1,7 @@
+Copia aquí el CONTENIDO de "Legacy-Fantasy - High Forest 2.3" (solo hacen falta los .png),
+conservando las carpetas: Assets, Background, Character, HUD, Mob, Trees.
+
+Ejemplo de ruta correcta:
+  src/main/resources/assets/Character/Idle/Idle-Sheet.png
+
+JUGAR.bat y PREPARAR-ENTREGA.bat lo hacen automáticamente.

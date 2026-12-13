@@ -1,0 +1,11 @@
+target/
+puntuaciones.txt
+*.class
+.idea/
+nbproject/private/
+.herramientas/
+registro.txt
+registro-instalacion.txt
+entrega/
+dist/
+dependency-reduced-pom.xml
